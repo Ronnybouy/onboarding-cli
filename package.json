@@ -1,0 +1,19 @@
+{
+  "name": "onboarding-cli",
+  "version": "1.0.0",
+  "description": "CLI tool for evaluating user onboarding flows",
+  "main": "dist/index.js",
+  "bin": {
+    "onboard": "./onboard"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npx tsx --test test/integration.test.ts"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.2.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.9.3"
+  }
+}
